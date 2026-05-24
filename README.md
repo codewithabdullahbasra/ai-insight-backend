@@ -38,12 +38,6 @@ npm start        # production
 
 The server starts on **http://localhost:3000** (configurable via `PORT`).
 
-### Demo accounts (password: `demo1234`)
-| Email | Role |
-|-------|------|
-| admin@demo.com | admin |
-| priya@demo.com | investor |
-| rahul@demo.com | investor |
 
 ---
 
