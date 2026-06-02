@@ -24,13 +24,6 @@ A complete REST API for the **InvestLens AI Product Interest Analyzer** frontend
 # 1. Install dependencies
 npm install
 
-# 2. Configure environment
-cp .env.example .env
-# Edit .env — at minimum set JWT_SECRET
-
-# 3. Seed demo data
-npm run seed
-
 # 4. Start the server
 npm run dev      # development (nodemon)
 npm start        # production
